@@ -2,3 +2,4 @@ Name: Ehtesham Khan Niazi
 Roll No: 2026F-BCS-106
 Department: Computer Science
 Section: C
+Program: BS Computer Science
