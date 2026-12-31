@@ -3,3 +3,4 @@ Roll No: 2026F-BCS-106
 Department: Computer Science
 Section: C
 Program: BS Computer Science
+Semester: 1st Semester
